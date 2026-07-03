@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration | InternConnect</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+
+        <div class="logo">
+            <h2>Intern<span>Connect</span></h2>
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="login.html">Login</a></li>
+
+            <li><a href="register.html" class="active">Register</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- Registration Form -->
+
+    <div class="form-container">
+
+        <div class="form-box">
+
+            <h2>Create Student Account</h2>
+
+            <form id="registerForm">
+
+                <input
+                type="text"
+                id="name"
+                placeholder="Full Name"
+                required>
+
+                <input
+                type="email"
+                id="email"
+                placeholder="Email Address"
+                required>
+
+                <input
+                type="text"
+                id="college"
+                placeholder="College Name"
+                required>
+
+                <input
+                type="text"
+                id="branch"
+                placeholder="Branch"
+                required>
+
+                <input
+                type="text"
+                id="skills"
+                placeholder="Skills (HTML, CSS, Java...)"
+                required>
+
+                <input
+                type="password"
+                id="password"
+                placeholder="Password"
+                required>
+
+                <input
+                type="password"
+                id="confirmPassword"
+                placeholder="Confirm Password"
+                required>
+
+                <button type="submit">
+                    Register
+                </button>
+
+            </form>
+
+            <p class="bottom-text">
+
+                Already have an account?
+
+                <a href="login.html">
+                    Login
+                </a>
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

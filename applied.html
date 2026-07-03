@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Applied Internships</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<nav>
+
+    <div class="logo">
+
+        <h2>Intern<span>Connect</span></h2>
+
+    </div>
+
+    <ul class="nav-links">
+
+        <li><a href="dashboard.html">Dashboard</a></li>
+
+        <li><a href="profile.html">Profile</a></li>
+
+        <li><a href="internships.html">Internships</a></li>
+
+        <li><a href="applied.html" class="active">Applied</a></li>
+
+        <li><a href="login.html">Logout</a></li>
+
+    </ul>
+
+</nav>
+
+<section class="applied-section">
+
+    <h2>Applied Internships</h2>
+
+    <table class="applied-table">
+
+        <thead>
+
+            <tr>
+
+                <th>Company</th>
+
+                <th>Role</th>
+
+                <th>Status</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="applicationTable">
+
+        </tbody>
+
+    </table>
+
+</section>
+
+<script>
+
+let applications = JSON.parse(localStorage.getItem("applications")) || [];
+
+let table = document.getElementById("applicationTable");
+
+if(applications.length===0){
+
+    table.innerHTML = `
+    <tr>
+        <td colspan="3" style="text-align:center;">
+            No Applications Yet
+        </td>
+    </tr>
+    `;
+
+}
+
+else{
+
+    applications.forEach(function(app){
+
+        table.innerHTML += `
+
+        <tr>
+
+            <td>${app.company}</td>
+
+            <td>${app.role}</td>
+
+            <td style="color:green;font-weight:bold;">
+                ${app.status}
+            </td>
+
+        </tr>
+
+        `;
+
+    });
+
+}
+
+</script>
+
+</body>
+
+</html>
